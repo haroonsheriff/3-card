@@ -1,0 +1,112 @@
+body{
+    background-color: hsl(0, 0%, 95%);
+}
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+h2{
+  font-family: "Big Shoulders", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  color:  hsla(0, 0%, 100%, 0.75);
+  line-height: 1;
+  letter-spacing: 2px;
+  margin-top: 25px;
+}
+i{
+    margin-top: 20px;
+}
+p{
+  font-family: "Lexend Deca", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  line-height: 1.7;
+  font-style: normal;
+  color: hsl(0, 0%, 95%);
+  font-size: 15px;
+  max-width: 210px;
+  margin-top: 25px;
+
+}
+button{
+    padding: 9px 15px;
+    border-color: white;
+    border-radius: 40px;
+    font-size: 15px;
+    margin-top: 70px;
+    width: 150px;
+}
+
+.parent{
+    display: flex;
+    padding: 0px 150px;
+    padding-top: 100px;
+    padding-bottom: 80px;
+    margin: 100px 50px;
+    box-shadow:rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.parent .sedans{
+    background-color:  hsl(31, 77%, 52%);
+    padding: 25px;
+    padding-right:50px ;
+}
+.parent .survs{
+    background-color:  hsl(184, 100%, 22%);
+    padding: 25px;
+    padding-right:50px ;
+}
+.parent .luxury{
+    background-color: hsl(179, 100%, 13%);
+    padding: 25px;
+     padding-right:50px ;
+}
+.parent>div{
+    width:300px;
+}
+.parent .sedans button{
+    color:  hsl(31, 77%, 52%);
+}
+.parent .survs button{
+    color: hsl(184, 100%, 22%);
+}
+.parent .luxury button{
+    color: hsl(179, 100%, 13%) ;
+}
+img,h2,p,button{
+    margin-left: 10px;
+}
+img{
+    margin-top: 10px;
+}
+@media (max-width: 375px) {
+
+  body{
+    padding: 20px;
+  }
+
+  .parent{
+    flex-direction: column;   /* 🔥 stack */
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .parent > div{
+    width: 100%;              /* full width */
+    padding: 35px 30px;
+  }
+
+  p{
+    max-width: 100%;          /* no forced wrap */
+  }
+
+  button{
+    margin-top: 30px;
+    font-size: 12px;
+  }
+}
